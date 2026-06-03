@@ -4,7 +4,6 @@ export default function TrustTicker() {
         'Top 10 Global Data companies',
         'YC backed robotics startup',
         'Leading AI finance tool',
-        "India's top robotics company",
     ]
     const doubled = [...tags, ...tags]
 
