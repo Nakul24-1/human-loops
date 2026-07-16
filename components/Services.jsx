@@ -22,6 +22,8 @@ const PRACTICES = [
                     'Hand keypoints, gaze tracking, action labels, contact points',
                     'Volume from pilot (hundreds of hours) to program scale (100,000+ hours)',
                 ],
+                video: '/egocentric-sample.mp4',
+                sampleLink: 'https://drive.google.com/drive/folders/1RqCkJyCcDoPJyQuHUO42uPZaVFDCWvzs',
             },
             {
                 num: '02',
@@ -255,6 +257,25 @@ export default function Services() {
                             <ul className="svc-detail-list">
                                 {active.included.map((item, i) => (<li key={i}>{item}</li>))}
                             </ul>
+                            {active.video && (
+                                <video
+                                    className="svc-detail-video"
+                                    src={active.video}
+                                    controls
+                                    playsInline
+                                    preload="metadata"
+                                />
+                            )}
+                            {active.sampleLink && (
+                                <a
+                                    className="svc-detail-samplelink"
+                                    href={active.sampleLink}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    See samples of our work →
+                                </a>
+                            )}
                         </motion.div>
                     </AnimatePresence>
 
