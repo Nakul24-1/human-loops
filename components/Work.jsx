@@ -6,17 +6,17 @@ const CASES = [
     {
         num: '01',
         tag: 'Physical AI · Egocentric Data Program',
-        title: '50,000 hours across 120 commercial environments and 300+ households.',
+        title: '20,000 hours across 30 commercial environments and 200+ households.',
         hook: 'Two months. Strict per-contributor quotas. iPhone-only capture via the client app.',
         steps: [
             { num: '01', label: 'Challenge', text: 'High-diversity first-person video for model pretraining. Strict per-contributor quotas, iPhone-only capture via the client mobile app, two-month window.' },
-            { num: '02', label: 'Deployment', text: 'Sourced 120 commercial environments across retail, industrial, agriculture, and automotive. Onboarded 300+ households. 125 hours per commercial contributor, 50 per household, set to hit diversity targets. 40 field supervisors managed contributors in person to maintain 95% data quality accuracy.' },
-            { num: '03', label: 'Outcome', text: '50,000 hours delivered inside the window. Diversity targets met across environment, demographic, and task.' },
+            { num: '02', label: 'Deployment', text: 'Sourced 30 commercial environments across retail, industrial, agriculture, and automotive. Onboarded 200+ households. 125 hours per commercial contributor, 50 per household, set to hit diversity targets. Field supervisors managed contributors in person to maintain 95% data quality accuracy.' },
+            { num: '03', label: 'Outcome', text: '20,000 hours delivered inside the window. Diversity targets met across environment, demographic, and task.' },
         ],
         stats: [
-            { num: '50,000', label: 'Hours delivered' },
-            { num: '120', label: 'Commercial environments' },
-            { num: '300+', label: 'Households' },
+            { num: '20,000', label: 'Hours delivered' },
+            { num: '30', label: 'Commercial environments' },
+            { num: '200+', label: 'Households' },
         ],
         actions: [
             { label: 'See sample egocentric videos →', primary: true, href: 'https://drive.google.com/drive/folders/1uyFZ0tCjoYm4kY6kS92d7d5vfF3mGDeT?usp=sharing' },

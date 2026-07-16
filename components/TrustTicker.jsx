@@ -1,9 +1,8 @@
 export default function TrustTicker() {
     const tags = [
-        'World Model Labs',
-        'Top 10 Global Data companies',
-        'YC backed robotics startup',
-        'Leading AI finance tool',
+        'Top 3 Global Data Companies',
+        'Largest Physical Data Aggregator',
+        '10+ Data Companies',
     ]
     const doubled = [...tags, ...tags]
 

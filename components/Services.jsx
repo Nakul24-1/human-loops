@@ -119,6 +119,12 @@ const PRACTICES = [
             },
         ],
     },
+    {
+        id: 'med',
+        label: 'Medical',
+        comingSoon: true,
+        services: [],
+    },
 ]
 
 function PlusIcon() {
@@ -141,7 +147,7 @@ export default function Services() {
     const resumeTimerRef = useRef(null)
     const practice = PRACTICES[practiceIdx]
     const active = practice.services[activeIdx]
-    const autoplayActive = !permanentlyPaused && !hoverPaused && inView
+    const autoplayActive = !permanentlyPaused && !hoverPaused && inView && practice.services.length > 0
 
     const switchPractice = (i) => {
         setPracticeIdx(i)
@@ -223,6 +229,15 @@ export default function Services() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.25}>
+                {practice.comingSoon ? (
+                    <div className="svc-soon">
+                        <span className="svc-soon-badge">Coming soon</span>
+                        <div className="svc-soon-title">Medical data, in-house.</div>
+                        <div className="svc-soon-text">
+                            We&apos;re building a dedicated medical practice — collection, annotation, and validation run end to end by our own team, under the same controlled environment as our Physical AI and Finance work. Details soon.
+                        </div>
+                    </div>
+                ) : (
                 <div className="svc-accordion">
                     <AnimatePresence mode="wait">
                         <motion.div
@@ -263,6 +278,7 @@ export default function Services() {
                         ))}
                     </div>
                 </div>
+                )}
             </AnimatedSection>
         </section>
     )

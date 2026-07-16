@@ -2,8 +2,8 @@
 
 import AnimatedSection from './AnimatedSection'
 
-const FORMAT_CHIPS = ['RLDS', 'HDF5', 'LeRobot V2', 'MCAP', 'zarr']
-const FLOW_STEPS = ['Capture', 'Teleop', 'Annotate', 'QA', 'Delivery']
+const FORMAT_CHIPS = ['IMU', 'MP4', 'MCAP', 'Synchronised']
+const FLOW_STEPS = ['Capture', 'Egocentric', 'Metadata', 'Cloud', 'QC', 'Annotate', 'Delivery']
 
 export default function Positioning() {
     return (

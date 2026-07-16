@@ -4,12 +4,12 @@ import AnimatedSection from './AnimatedSection'
 import { LINKEDIN_URL, CONTACT_EMAIL } from '@/lib/constants'
 
 const JOBS = [
-    { title: 'Field Operations Manager', tags: ['Physical AI Ops', 'Nagpur', 'Full-time'] },
-    { title: 'Operations Manager', tags: ['Ops Leadership', 'Nagpur', 'Full-time'] },
-    { title: 'Operations Associate', tags: ['HITL Ops', 'Nagpur', 'Full-time'] },
+    { title: 'Project Manager', tags: ['Program Management', 'Nagpur', 'Full-time'] },
+    { title: 'Team Lead (Annotation Team)', tags: ['Annotation Ops', 'Nagpur', 'Full-time'] },
+    { title: 'Operations Generalist', tags: ['Ops', 'Nagpur', 'Full-time'] },
+    { title: 'Operations Associate (Night Shift)', tags: ['HITL Ops', 'Nagpur', 'Full-time'] },
+    { title: 'Field Supervisor (Night/Day Shifts)', tags: ['Physical AI Ops', 'Nagpur', 'Full-time'] },
     { title: 'Annotator', tags: ['Data Ops', 'Nagpur', 'Full-time'] },
-    { title: 'Recruiter', tags: ['People Ops', 'Nagpur', 'Full-time'] },
-    { title: 'Operations Intern', tags: ['Multiple teams', 'Nagpur', 'Full-time'] },
 ]
 
 export default function Careers() {
